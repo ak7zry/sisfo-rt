@@ -1,0 +1,157 @@
+[
+    {
+        "id": 1,
+        "nama": "Budi Santoso",
+        "nik": "3275010101900001",
+        "tgl_lahir": "1990-01-01",
+        "alamat": "Jl. Mekarsari No. 10",
+        "no_telp": "081234567890",
+        "perkawinan": "Kawin",
+        "keaktifan": "Aktif",
+        "warganegara": "WNI"
+    },
+    {
+        "id": 2,
+        "nama": "Ani Rahmawati",
+        "nik": "3275010512950002",
+        "tgl_lahir": "1995-12-05",
+        "alamat": "Jl. Mekarsari No. 15",
+        "no_telp": "087654321098",
+        "perkawinan": "Belum Kawin",
+        "keaktifan": "Aktif",
+        "warganegara": "WNI"
+    },
+    {
+        "id": 3,
+        "nama": "Charlie Tan",
+        "nik": "3275011003850003",
+        "tgl_lahir": "1985-03-10",
+        "alamat": "Jl. Mekarsari No. 20",
+        "no_telp": "089876543210",
+        "perkawinan": "Kawin",
+        "keaktifan": "Pasif",
+        "warganegara": "WNA"
+    },
+    {
+        "id": 4,
+        "nama": "Dewi Kurnia",
+        "nik": "3275011202980004",
+        "tgl_lahir": "1998-02-12",
+        "alamat": "Jl. Mekarsari No. 5A",
+        "no_telp": "081122334455",
+        "perkawinan": "Belum Kawin",
+        "keaktifan": "Aktif",
+        "warganegara": "WNI"
+    },
+    {
+        "id": 5,
+        "nama": "Eko Prasetyo",
+        "nik": "3275012507800005",
+        "tgl_lahir": "1980-07-25",
+        "alamat": "Jl. Mekarsari No. 30",
+        "no_telp": "085566778899",
+        "perkawinan": "Kawin",
+        "keaktifan": "Aktif",
+        "warganegara": "WNI"
+    },
+    {
+        "id": 6,
+        "nama": "Fahmi Ahmad",
+        "nik": "3275011409750006",
+        "tgl_lahir": "1975-09-14",
+        "alamat": "Jl. Mekarsari No. 45",
+        "no_telp": "081299887766",
+        "perkawinan": "Kawin",
+        "keaktifan": "Pasif",
+        "warganegara": "WNI"
+    },
+    {
+        "id": 7,
+        "nama": "Gita Larasati",
+        "nik": "3275011103920007",
+        "tgl_lahir": "1992-03-11",
+        "alamat": "Jl. Mekarsari No. 50",
+        "no_telp": "087811223344",
+        "perkawinan": "Kawin",
+        "keaktifan": "Aktif",
+        "warganegara": "WNI"
+    },
+    {
+        "id": 8,
+        "nama": "Hendra Wijaya",
+        "nik": "3275010905880008",
+        "tgl_lahir": "1988-05-09",
+        "alamat": "Jl. Mekarsari No. 12B",
+        "no_telp": "085699887755",
+        "perkawinan": "Kawin",
+        "keaktifan": "Aktif",
+        "warganegara": "WNI"
+    },
+    {
+        "id": 9,
+        "nama": "Ika Permata",
+        "nik": "3275010306000009",
+        "tgl_lahir": "2000-06-03",
+        "alamat": "Jl. Mekarsari No. 25",
+        "no_telp": "081344556677",
+        "perkawinan": "Belum Kawin",
+        "keaktifan": "Aktif",
+        "warganegara": "WNI"
+    },
+    {
+        "id": 10,
+        "nama": "Joko Susilo",
+        "nik": "3275012911700010",
+        "tgl_lahir": "1970-11-29",
+        "alamat": "Jl. Mekarsari No. 35",
+        "no_telp": "089611009988",
+        "perkawinan": "Kawin",
+        "keaktifan": "Pasif",
+        "warganegara": "WNI"
+    },
+    {
+        "id": 11,
+        "nik": "3374090405920001",
+        "nama": "Hadi Martono",
+        "tgl_lahir": "1980-10-10",
+        "alamat": "Jl. Mekarsari No 14",
+        "no_telp": "08111111111111",
+        "perkawinan": "Kawin",
+        "keaktifan": "Aktif",
+        "warganegara": "WWNI",
+        "Keaktifan": "Aktif"
+    },
+    {
+        "id": 12,
+        "nik": "3321232332532222",
+        "nama": "Wahyoe Soetomo",
+        "tgl_lahir": "1990-10-25",
+        "alamat": "Jl. Mekarsari No 10",
+        "no_telp": "0822212122",
+        "perkawinan": "Kawin",
+        "keaktifan": "Aktif",
+        "warganegara": "WNI"
+    },
+    {
+        "id": 13,
+        "nik": "33221222121212",
+        "nama": "Suratmin",
+        "tgl_lahir": "1990-05-22",
+        "alamat": "Jl Mekarsarin No 40",
+        "no_telp": "08112555411",
+        "perkawinan": "Kawin",
+        "keaktifan": "Aktif",
+        "warganegara": "WNI"
+    },
+    {
+        "id": 14,
+        "nik": "3221223232323012",
+        "nama": "Tutik Wahyuni",
+        "tgl_lahir": "1989-01-20",
+        "alamat": "Jl Mekarsari No 09",
+        "no_telp": "08111212121",
+        "perkawinan": "Kawin",
+        "keaktifan": "Aktif",
+        "warganegara": "WNI"
+    }
+]

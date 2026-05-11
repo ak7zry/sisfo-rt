@@ -1,0 +1,72 @@
+[
+    {
+        "nama_kegiatan": "Kerja Bakti Rutin",
+        "tanggal": "2024-11-02",
+        "waktu": "08:00 - 11:00",
+        "tempat": "Sepanjang Jalan RT 001",
+        "keterangan": "Membersihkan selokan dan lingkungan sekitar."
+    },
+    {
+        "nama_kegiatan": "Rapat Bulanan RT",
+        "tanggal": "2024-11-05",
+        "waktu": "19:30 - Selesai",
+        "tempat": "Pos Ronda RT 001",
+        "keterangan": "Pembahasan iuran bulanan dan rencana kegiatan akhir tahun."
+    },
+    {
+        "nama_kegiatan": "Pengajian Rutin Ibu-ibu",
+        "tanggal": "2024-11-09",
+        "waktu": "16:00 - 17:30",
+        "tempat": "Rumah Ibu Ani (No. 15)",
+        "keterangan": "Kajian agama dan arisan bulanan."
+    },
+    {
+        "nama_kegiatan": "Latihan Bola Voli Pemuda",
+        "tanggal": "2024-11-12",
+        "waktu": "19:00 - 21:00",
+        "tempat": "Lapangan RT Samping",
+        "keterangan": "Persiapan turnamen antar-RT."
+    },
+    {
+        "nama_kegiatan": "Posyandu Balita",
+        "tanggal": "2024-11-15",
+        "waktu": "09:00 - 12:00",
+        "tempat": "Posyandu Terpadu RT 001",
+        "keterangan": "Pemeriksaan kesehatan rutin dan pemberian vitamin."
+    },
+    {
+        "nama_kegiatan": "Jumat Bersih Lingkungan",
+        "tanggal": "2024-11-22",
+        "waktu": "07:00 - 08:30",
+        "tempat": "Area sekitar Mushola",
+        "keterangan": "Fokus pada kebersihan tempat ibadah."
+    },
+    {
+        "nama_kegiatan": "Arisan Bapak-bapak",
+        "tanggal": "2024-11-25",
+        "waktu": "20:00 - Selesai",
+        "tempat": "Rumah Bapak Budi (No. 10)",
+        "keterangan": "Silaturahmi dan penarikan arisan."
+    },
+    {
+        "nama_kegiatan": "Peringatan Hari Guru",
+        "tanggal": "2024-11-25",
+        "waktu": "16:00 - 17:00",
+        "tempat": "Balai Pertemuan RT",
+        "keterangan": "Acara sederhana pemberian apresiasi kepada guru warga RT."
+    },
+    {
+        "nama_kegiatan": "Lomba Masak Kreasi Nasi Goreng",
+        "tanggal": "2024-12-01",
+        "waktu": "10:00 - 14:00",
+        "tempat": "Lapangan RT 001",
+        "keterangan": "Mempererat kebersamaan warga. Pendaftaran ditutup 28 November."
+    },
+    {
+        "nama_kegiatan": "Gotong Royong Pengecatan Pos",
+        "tanggal": "2024-12-07",
+        "waktu": "08:00 - 12:00",
+        "tempat": "Pos Ronda RT 001",
+        "keterangan": "Pengecatan ulang Pos Ronda dan perbaikan kecil."
+    }
+]
